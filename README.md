@@ -1,65 +1,63 @@
 # Muhammad Abdullah Shahzad — AI Engineering Portfolio
 
-A responsive personal portfolio highlighting selected work in agentic AI, retrieval-augmented generation, computer vision, applied machine learning, automation, and data engineering.
+A responsive personal portfolio presenting selected work across **Agentic AI, RAG, computer vision, applied machine learning, automation and data engineering**.
 
-## Portfolio website
+## Featured projects
 
-The site is a static HTML/CSS page designed for recruiter and engineering-team review.
+| Project | Focus |
+|---|---|
+| [Atlas Desktop AI Assistant](https://github.com/M-Abdullah-Shahzad/Atlas-Desktop-Ai-Asistant-) | Voice interaction, desktop tools and permission-aware automation |
+| [Smartphone Screen Inspection AI](https://github.com/M-Abdullah-Shahzad/Smartphone-Screen-Inspection-AI) | Computer vision, screen localization and defect segmentation |
+| [SentinAI Code Auditor](https://github.com/M-Abdullah-Shahzad/sentinai-multi-agent-code-auditor) | Multi-agent code review and local RAG |
+| [Cartlow Incremental ETL](https://github.com/M-Abdullah-Shahzad/cartlow-etl-schedule) | MariaDB, PostgreSQL and incremental loading |
+| [E-commerce Analytics](https://github.com/M-Abdullah-Shahzad/AI-RealTime-Ecommerce-Analytics) | Customer analytics, ML and separate Kafka/Spark demo |
+| [Network Intrusion Detection](https://github.com/M-Abdullah-Shahzad/Network-Intrusion-Detection-System) | UNSW-NB15, KNN, Naive Bayes and K-Means |
 
-- `index.html` — portfolio website.
-- `ab.jpg` — profile image used by the website.
-
-## Featured work
-
-| Project | Focus | Repository |
-|---|---|---|
-| Atlas Desktop AI Assistant | Voice interaction, desktop tools, permission-aware automation | [View project](https://github.com/M-Abdullah-Shahzad/Atlas-Desktop-Ai-Asistant-) |
-| Smartphone Screen Inspection AI | Computer vision, screen localization, defect segmentation | [View project](https://github.com/M-Abdullah-Shahzad/Smartphone-Screen-Inspection-AI) |
-| SentinAI Code Review Assistant | Local parsing, RAG, specialist LLM reviews | [View project](https://github.com/M-Abdullah-Shahzad/sentinai-multi-agent-code-auditor) |
-| Cartlow Incremental ETL | MariaDB, PostgreSQL, incremental loading and scheduling | [View project](https://github.com/M-Abdullah-Shahzad/cartlow-etl-schedule) |
-| E-commerce Customer Analytics | Customer analytics, ML, separate Kafka/Spark streaming demo | [View project](https://github.com/M-Abdullah-Shahzad/AI-RealTime-Ecommerce-Analytics) |
-| Network Intrusion Detection | UNSW-NB15, KNN, Naive Bayes, K-Means | [View project](https://github.com/M-Abdullah-Shahzad/Network-Intrusion-Detection-System) |
-
-## GitHub profile README
-
-`GITHUB_PROFILE_README.md` contains a concise profile README draft. To activate it on the GitHub profile, create a **public repository named exactly `M-Abdullah-Shahzad`** under the account and place the template content in that repository's root `README.md`.
+## Site structure
+- `index.html` — static portfolio page.
+- `ab.jpg` — profile image loaded from the repository root.
 
 ## Preview locally
 
-No build system or package installation is required.
+```bash
+git clone https://github.com/M-Abdullah-Shahzad/Portfolio.git
+cd Portfolio
+```
 
-1. Clone the repository:
+Open `index.html` directly in a browser. Keep `ab.jpg` beside it.
 
-   ```bash
-   git clone https://github.com/M-Abdullah-Shahzad/Portfolio.git
-   cd Portfolio
-   ```
+Optional local server:
 
-2. Open `index.html` in a browser.
+```bash
+python -m http.server 8000
+```
 
-The profile image is loaded from the adjacent `ab.jpg` file, so keep both files in the repository root.
+Visit `http://localhost:8000`.
 
 ## Publish with GitHub Pages
+1. Open repository **Settings → Pages**.
+2. Select **Deploy from a branch**.
+3. Choose `main` and `/(root)`.
+4. Save and use the URL displayed by GitHub Pages.
 
-After merging the approved portfolio update:
+## Validation checklist
+- [ ] Open the page at desktop and mobile widths.
+- [ ] Confirm profile image path resolves.
+- [ ] Open every project link.
+- [ ] Check browser console for missing assets or JavaScript errors.
+- [ ] Verify contact links and content before publishing.
 
-1. Open the repository's **Settings**.
-2. Select **Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**.
-4. Select `main` and the `/(root)` folder, then save.
-5. Use the URL GitHub Pages displays in the Pages settings.
+This is a static site; no package installation or backend is required by the documented setup.
 
-The website is static and does not require a server-side runtime.
+## GitHub profile README
+`GITHUB_PROFILE_README.md` is a draft template. To use it as the account profile README, create a public repository named exactly `M-Abdullah-Shahzad` and place the template at its root as `README.md`.
 
 ## Contact
-
 - GitHub: [M-Abdullah-Shahzad](https://github.com/M-Abdullah-Shahzad)
 - LinkedIn: [Muhammad Abdullah Shahzad](https://www.linkedin.com/in/muhammad-abdullah-shahzad-ai/)
 
-## Scope and accuracy
-
-This portfolio is a curated overview, not a claim that every listed project is production-deployed. Follow each repository for implementation details, setup instructions, current capabilities, and documented limitations.
+## Accuracy note
+This portfolio is a curated overview, not a claim that every project is production-deployed. Refer to each repository for implementation details, setup, limitations and current status.
 
 ## License
-
-No license is currently declared for this portfolio. Contact the repository owner before reuse or redistribution.
+No license is currently declared for this portfolio.
